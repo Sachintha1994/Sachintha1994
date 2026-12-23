@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="t d">
+<title id="t">Thilina Weerasinghe, Software Engineer</title>
+<desc id="d">Animated banner: requests travel from an API gateway through Java microservices to a database.</desc>
+<style>
+text{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif}
+.m{font-family:Consolas,'SFMono-Regular',Menlo,monospace}
+.n{fill:#16263a;stroke:#35506d;stroke-width:1.5}
+.l{fill:#dce8f5;font-size:16px;text-anchor:middle}
+.w{fill:none;stroke:#2b4059;stroke-width:2}
+.p{fill:none;stroke:#f7941d;stroke-width:4;stroke-linecap:round;stroke-dasharray:14 400;stroke-dashoffset:14;animation:go 3s linear infinite}
+.q{stroke:#4fc3c7}
+.r{opacity:0;animation:swap 12s infinite}
+.r1{opacity:1}
+.k{animation:blink 1s steps(1) infinite}
+.g{animation:pulse 3s ease-in-out infinite}
+@keyframes go{0%{stroke-dashoffset:14}50%,100%{stroke-dashoffset:-200}}
+@keyframes swap{0%{opacity:0;transform:translateY(10px)}4%,29%{opacity:1;transform:none}33%,100%{opacity:0;transform:translateY(-10px)}}
+@keyframes blink{50%{opacity:0}}
+@keyframes pulse{0%,55%,100%{stroke:#35506d}75%{stroke:#4fc3c7}}
+@media (prefers-reduced-motion:reduce){.p,.r,.k,.g{animation:none}.p{opacity:0}}
+</style>
+<rect width="1200" height="320" rx="16" fill="#0d1826"/>
+<text x="60" y="112" fill="#8fa9c4" font-size="22">Hi, I'm</text>
+<text x="58" y="166" fill="#fff" font-size="48" font-weight="600">Thilina Weerasinghe</text>
+<text x="60" y="206" fill="#c3d3e4" font-size="21">Software Engineer at PayMedia, Colombo</text>
+<text class="m k" x="60" y="256" fill="#f7941d" font-size="21">&gt;</text>
+<g class="m" fill="#f7941d" font-size="21">
+<text class="m r r1" x="84" y="256">Java and Spring Boot</text>
+<text class="m r" x="84" y="256" style="animation-delay:4s">Fintech microservices</text>
+<text class="m r" x="84" y="256" style="animation-delay:8s">Open-source AI tools</text>
+</g>
+<path class="w" d="M780 160C830 160 830 75 880 75M780 160H880M780 160C830 160 830 245 880 245M1010 75C1050 75 1050 160 1070 160M1010 160H1070M1010 245C1050 245 1050 160 1070 160"/>
+<path class="p" d="M780 160C830 160 830 75 880 75"/>
+<path class="p" style="animation-delay:1s" d="M780 160H880"/>
+<path class="p" style="animation-delay:2s" d="M780 160C830 160 830 245 880 245"/>
+<path class="p q" style="animation-delay:1.5s" d="M1010 75C1050 75 1050 160 1070 160"/>
+<path class="p q" style="animation-delay:2.5s" d="M1010 160H1070"/>
+<path class="p q" style="animation-delay:3.5s" d="M1010 245C1050 245 1050 160 1070 160"/>
+<rect class="n" x="670" y="132" width="110" height="56" rx="8"/><text class="l" x="725" y="166">Gateway</text>
+<rect class="n g" x="880" y="50" width="130" height="50" rx="8"/><text class="l" x="945" y="81">Auth</text>
+<rect class="n g" style="animation-delay:1s" x="880" y="135" width="130" height="50" rx="8"/><text class="l" x="945" y="166">Payments</text>
+<rect class="n g" style="animation-delay:2s" x="880" y="220" width="130" height="50" rx="8"/><text class="l" x="945" y="251">Wallet</text>
+<path class="n" d="M1070 138v44c0 18 80 18 80 0v-44"/><ellipse class="n" cx="1110" cy="138" rx="40" ry="12"/><text class="l" x="1110" y="176">DB</text>
+</svg>

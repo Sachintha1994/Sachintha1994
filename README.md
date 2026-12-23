@@ -1,54 +1,65 @@
-<h1 align="center">Hi, I'm Thilina Weerasinghe</h1>
-<h3 align="center">Always excited to learn, build, and collaborate!</h3>
-
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Sachintha1994&label=Profile%20views&color=0e75b6&style=flat" alt="sandeepa-git" />
+  <img src="./header.svg" width="100%" alt="Thilina Weerasinghe, Software Engineer at PayMedia, Colombo" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=F7941D&center=true&vCenter=true&multiline=true&width=600&lines=Backend+Dev+%7C+AI+Enthusiast+%7C+Cloud+Explorer;" alt="Typing SVG" />
+  <a href="https://thilina-weerasinghe-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0d1826?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/thilina-weerasinghe/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <img src="https://komarev.com/ghpvc/?username=Sachintha1994&label=Profile%20views&color=f7941d&style=for-the-badge" alt="Profile views" />
 </p>
 
----
+## About me
 
-- I’m currently learning **Java, .Net, Angular, and React.js**
-- More about me on [LinkedIn](https://www.linkedin.com/in/thilina-weerasinghe/)
-- **Fun fact**: I can debug code faster than I can decide what to eat 🍔💻
+I build backend services for fintech products with **Java and Spring Boot**, and work across the stack with .NET, Angular and React. Outside work I make open-source desktop and AI tools in Python.
 
----
+Fun fact: I can debug code faster than I can decide what to eat.
 
-### Connect with me:
+## Featured projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Sachintha1994/perfmon">PerfMon</a></h3>
+      <p>Live performance monitor and benchmark for Windows, with a local AI chat.</p>
+      <p><code>Python</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Sachintha1994/code-reviewer">AI Code Reviewer</a></h3>
+      <p>Reviews only the code changed since a base branch and suggests fixes.</p>
+      <p><code>Python</code> <code>FastAPI</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Sachintha1994/Trading-Bot">Trading Bot</a></h3>
+      <p>Binance Spot bot with multi-coin scanning, Gemini checks and a dashboard.</p>
+      <p><code>Python</code> <code>Streamlit</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://thilina-weerasinghe-portfolio.vercel.app">Portfolio site</a></h3>
+      <p>My work, skills and experience in one place.</p>
+      <p><code>Next.js</code> <code>TypeScript</code></p>
+    </td>
+  </tr>
+</table>
+
+## Tech stack
+
+**Backend**
+
+<img src="https://skillicons.dev/icons?i=java,spring,dotnet,python" alt="Java, Spring Boot, .NET, Python" />
+
+**Frontend**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,angular,ts,js,tailwind" alt="React, Next.js, Angular, TypeScript, JavaScript, Tailwind CSS" />
+
+**Data, cloud and tools**
+
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,aws,azure,gcp,docker,git" alt="MySQL, MongoDB, AWS, Azure, Google Cloud, Docker, Git" />
+
+## GitHub activity
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/thilina-weerasinghe/" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="30" width="40" alt="LinkedIn" />
-  </a>
-</p>
-
----
-
-### Languages & Tools
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,angular,tailwind,html,css,js,ts,java,python,mysql,mongodb,aws,azure,gcp,docker,git,github,vscode" />
-</p>
-
----
-
-### GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Sachintha1994&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Sachintha1994&theme=tokyonight&hide_border=true" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sachintha1994&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-### ☕ Support Me
-
-<p align="center">
-  <a href="https://ko-fi.com/Manage" target="_blank">
-    <img src="https://cdn.ko-fi.com/cdn/kofi3.png?v=3" height="40" alt="Buy Me A Coffee" />
-  </a>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Sachintha1994&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sachintha1994&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
 </p>
